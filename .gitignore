@@ -42,3 +42,32 @@ Thumbs.db
 .nx/workspace-data
 .cursor/rules/nx-rules.mdc
 .github/instructions/nx.instructions.md
+
+vite.config.*.timestamp*
+vitest.config.*.timestamp*
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# TypeScript / ESLint caches
+*.tsbuildinfo
+.eslintcache
+
+# Build outputs (ensure trailing slash)
+dist/
+build/
+coverage/
+
+# Nx cache (already present, keep)
+.nx/cache/
+.nx/workspace-data/
+
+# OS noise
+desktop.ini
+
+# Vitest cache (if you use it)
+.vitest/
